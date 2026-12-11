@@ -48,65 +48,80 @@ const permanentMarker = Permanent_Marker({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://example.com"),
+  metadataBase: new URL("https://mikescorner.vercel.app"),
 
   title: {
-    default: "Online Store",
-    template: "%s | Online Store",
+    default: "Mike's Corner",
+    template: "%s | Mike's Corner",
   },
 
-  description: "A reusable online store built with Next.js.",
-
-  keywords: ["online store", "ecommerce", "shop", "products"],
+  description: "Mike's Corner – subs, sides og drikke.",
 
   authors: [
     {
-      name: "Store Name",
-      url: "https://example.com",
+      name: "Mike's Corner",
+      url: "https://mikescorner.vercel.app",
     },
   ],
 
-  creator: "Store Name",
-  publisher: "Store Name",
+  creator: "Kodera",
+  publisher: "Mike's Corner",
+
+  // ------------------------------------
+
+  // når siden lanseres:
+
+  // robots: {
+  //   index: true,
+  //   follow: true,
+  // },
+
+  // og fjerne denne:
 
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
+    googleBot: {
+      index: false,
+      follow: false,
+    },
   },
 
+  // -------------------------------------
+
   openGraph: {
-    title: "Online Store",
-    description: "A reusable online store built with Next.js.",
-    url: "https://example.com",
-    siteName: "Online Store",
+    title: "Mike's Corner",
+    description: "Mike's Corner – subs, sides og drikke.",
+    url: "https://mikescorner.vercel.app",
+    siteName: "Mike's Corner",
     type: "website",
-    locale: "en_US",
+    locale: "nb_NO",
     images: [
       {
-        url: "/images/og-image.jpg",
+        url: "/images/herobanner/mikes-corner-meta-banner.webp",
         width: 1200,
         height: 630,
-        alt: "Online Store",
+        alt: "Mike's Corner",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Online Store",
-    description: "A reusable online store built with Next.js.",
-    images: ["/images/og-image.jpg"],
+    title: "Mike's Corner",
+    description: "Mike's Corner – subs, sides og drikke.",
+    images: ["/images/herobanner/mikes-corner-meta-banner.webp"],
   },
 
   icons: {
-    icon: "/favicon.ico",
+    icon: "/images/herobanner/favicon.png",
   },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html
-      lang="en"
+      lang="nb"
       className={`
         ${geistSans.variable}
         ${geistMono.variable}
